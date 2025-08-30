@@ -1,0 +1,353 @@
+/* Variables pastel */
+:root {
+    --primary-color: #a3c9f7;
+    --secondary-color: #f7cac9;
+    --success-color: #b7e4c7;
+    --danger-color: #f7b7a3;
+    --info-color: #ffe5b4;
+    --text-color: #5a5a5a;
+    --bg-light: #fdf6f0;
+    --bg-dark: #b4b4b4;
+}
+
+/* Reset básico */
+* {
+    box-sizing: border-box;
+}
+body, h1, h2, h3, h4, h5, h6, p, ul, li, figure, figcaption, blockquote, dl, dd {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: var(--text-color);
+}
+
+body {
+    background: var(--bg-light);
+    min-height: 100vh;
+}
+
+/* Navbar */
+nav {
+    padding: 16px 0;
+    background: var(--primary-color);
+    box-shadow: 0 2px 8px rgba(163,201,247,0.08);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav a.logo {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--text-color);
+    text-decoration: none;
+    margin-right: 32px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    color: var(--text-color);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: background 0.2s, color 0.2s;
+}
+
+nav ul li a:hover {
+    background: var(--secondary-color);
+    color: #fff;
+}
+
+/* Hero Section */
+header {
+    background: linear-gradient(90deg, var(--primary-color) 60%, var(--secondary-color) 100%);
+    color: var(--text-color);
+    padding: 48px 0 32px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 16px;
+}
+
+header p {
+    font-size: 1.2rem;
+    margin-bottom: 24px;
+}
+
+header a {
+    background: var(--secondary-color);
+    color: var(--text-color);
+    padding: 12px 32px;
+    border-radius: 24px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 2px 8px rgba(247,202,201,0.08);
+    transition: background 0.2s, color 0.2s;
+}
+
+header a:hover {
+    background: var(--primary-color);
+    color: #fff;
+}
+
+header img {
+    max-width: 400px;
+    width: 100%;
+    height: auto;
+    border-radius: 24px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+    display: block;
+    margin: 0 auto;
+}
+
+/* Categorías Populares */
+main > div:first-child {
+    text-align: center;
+    margin: 32px 0 24px 0;
+}
+
+main h2 {
+    font-size: 2rem;
+    margin-bottom: 8px;
+}
+
+main p {
+    font-size: 1.1rem;
+    color: #7a7a7a;
+}
+
+main > div:nth-child(2) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+    margin-bottom: 32px;
+}
+
+main > div:nth-child(2) > div {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(183,228,199,0.07);
+    padding: 32px 24px;
+    text-align: center;
+    width: 300px;
+    transition: transform 0.2s;
+}
+
+main > div:nth-child(2) > div:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 6px 24px rgba(247,202,201,0.12);
+}
+
+main i {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 16px;
+}
+
+/* Carrusel */
+.carousel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    margin: 32px 0;
+}
+
+.carousel figure {
+    margin: 0;
+    padding: 0;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(163,201,247,0.07);
+    background: #fff;
+    width: 400px;
+    text-align: center;
+}
+
+.carousel figure img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.carousel figcaption {
+    padding: 16px;
+    font-size: 1.1rem;
+    color: #5a5a5a;
+}
+
+.carousel button {
+    background: var(--secondary-color);
+    color: #5a5a5a;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.carousel button:hover {
+    background: var(--primary-color);
+    color: #fff;
+}
+
+/* Sección de estadísticas */
+section {
+    background: var(--info-color);
+    color: #5a5a5a;
+    padding: 32px 0;
+    margin: 32px 0 0 0;
+}
+
+section > div > div {
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+    flex-wrap: wrap;
+}
+
+section > div > div > div {
+    text-align: center;
+    min-width: 120px;
+}
+
+section > div > div > div > div,
+section > div > div > div > span {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+section p {
+    font-size: 1rem;
+}
+
+/* Footer */
+footer {
+    background: var(--secondary-color);
+    color: #5a5a5a;
+    padding: 32px 0 16px 0;
+    text-align: center;
+    margin-top: 32px;
+}
+
+footer h5 {
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 8px 0;
+}
+
+footer ul li {
+    display: inline-block;
+    margin: 0 8px;
+}
+
+footer a {
+    color: #5a5a5a;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    color: var(--primary-color);
+}
+
+/* Formulario de contacto */
+form {
+    background: #fff;
+    padding: 32px 24px;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(247,183,163,0.07);
+    max-width: 500px;
+    margin: 32px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+form label {
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+form input,
+form select,
+form textarea {
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+form button[type="submit"] {
+    background: var(--primary-color);
+    color: #fff;
+    border: none;
+    padding: 12px 0;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+form button[type="submit"]:hover {
+    background: var(--secondary-color);
+    color: #5a5a5a;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    header > div {
+        flex-direction: column;
+        gap: 24px;
+    }
+    main > div:nth-child(2) {
+        flex-direction: column;
+        align-items: center;
+    }
+    section > div > div {
+        flex-direction: column;
+        gap: 24px;
+    }
+    .carousel figure {
+        width: 100%;
+        min-width: 0;
+    }
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
